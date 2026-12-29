@@ -1,0 +1,13 @@
+{
+  "name": "سيد القرار: محاكاة الدول الواقعية",
+  "short_name": "سيد القرار",
+  "description": "لعبة استراتيجية وإدارة دول واقعية باللغة العربية تشمل 44 دولة وخرائط حقيقية واقتصاداً وتحالفات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071419",
+  "theme_color": "#071419",
+  "icons": []
+}

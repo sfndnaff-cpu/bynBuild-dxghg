@@ -1,0 +1,9 @@
+{
+  "appId": "com.sayed.alqirar",
+  "appName": "سيد القرار",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
